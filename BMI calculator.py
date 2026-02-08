@@ -23,6 +23,4 @@ def calculate_bmi():
     else:
         print("Ожирение")
 
-
-# Запускаем функцию
 calculate_bmi()
